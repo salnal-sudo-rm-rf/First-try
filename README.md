@@ -1,0 +1,1 @@
+Hello guys i try to doing tool with ai this my first time if you want yo use you should creat a new file and we can say new file name is x than add these file in to x and the final is add your browser (sorry fore my English i am not good)
