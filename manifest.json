@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Akıllı Şifre Oluşturucu",
+  "version": "1.0.0",
+  "description": "Web Crypto API tabanlı, tamamen çevrimdışı çalışan güvenli ve özelleştirilebilir şifre oluşturucu.",
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Akıllı Şifre Oluşturucu"
+  },
+  "permissions": [
+    "storage"
+  ]
+}

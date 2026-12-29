@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Akıllı Şifre Oluşturucu</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <main class="container">
+    <header class="header">
+      <h1>Akıllı Şifre Oluşturucu</h1>
+      <span class="badge">Çevrimdışı • Crypto API</span>
+    </header>
+
+    <section class="password-box" aria-label="Oluşturulan Şifre">
+      <div class="password-display">
+        <input
+          type="text"
+          id="passwordOutput"
+          readonly
+          spellcheck="false"
+          aria-label="Oluşturulan şifre"
+        />
+        <button
+          type="button"
+          id="regenerateBtn"
+          class="icon-btn"
+          title="Yeniden Oluştur"
+          aria-label="Yeniden Oluştur"
+        >
+          ↻
+        </button>
+      </div>
+
+      <div class="strength-bar-wrap">
+        <div class="strength-meta">
+          <span>Şifre Gücü</span>
+          <strong id="strengthLabel">Güçlü</strong>
+        </div>
+        <div class="strength-track" aria-hidden="true">
+          <div id="strengthFill" class="strength-fill"></div>
+        </div>
+      </div>
+
+      <div class="action-row">
+        <button type="button" id="copyBtn" class="btn btn-primary">
+          Kopyala
+        </button>
+        <span id="copyStatus" class="copy-status" role="status" aria-live="polite"></span>
+      </div>
+    </section>
+
+    <section class="controls">
+      <div class="control-group">
+        <div class="label-row">
+          <label for="lengthSlider">Şifre Uzunluğu</label>
+          <input
+            type="number"
+            id="lengthNumber"
+            min="8"
+            max="64"
+            value="16"
+            aria-label="Şifre uzunluğu sayısal değer"
+          />
+        </div>
+        <input
+          type="range"
+          id="lengthSlider"
+          min="8"
+          max="64"
+          value="16"
+          aria-label="Şifre uzunluğu kaydırıcı"
+        />
+      </div>
+
+      <div class="control-group">
+        <span class="group-title">Karakter Türleri</span>
+        <div class="checkbox-grid">
+          <label class="checkbox-item">
+            <input type="checkbox" id="useUpper" checked />
+            <span>Büyük Harfler (A-Z)</span>
+          </label>
+          <label class="checkbox-item">
+            <input type="checkbox" id="useLower" checked />
+            <span>Küçük Harfler (a-z)</span>
+          </label>
+          <label class="checkbox-item">
+            <input type="checkbox" id="useDigits" checked />
+            <span>Rakamlar (0-9)</span>
+          </label>
+          <label class="checkbox-item">
+            <input type="checkbox" id="useSpecial" checked />
+            <span>Özel Karakterler (!@#$...)</span>
+          </label>
+        </div>
+      </div>
+
+      <div class="control-group">
+        <span class="group-title">Gelişmiş Kurallar</span>
+        <div class="checkbox-stack">
+          <label class="checkbox-item">
+            <input type="checkbox" id="excludeSimilar" />
+            <span>Benzer karakterleri hariç tut (l, 1, I, O, 0)</span>
+          </label>
+          <label class="checkbox-item">
+            <input type="checkbox" id="requireEachType" checked />
+            <span>Seçili her türden en az 1 karakter olsun</span>
+          </label>
+        </div>
+      </div>
+
+      <div class="control-group">
+        <label for="customExclude">Hariç Tutulacak Özel Karakterler</label>
+        <input
+          type="text"
+          id="customExclude"
+          class="text-input"
+          placeholder="Örn: <>&quot;'\/`~"
+          maxlength="64"
+          autocomplete="off"
+          spellcheck="false"
+        />
+      </div>
+
+      <p id="warningMessage" class="warning-text" role="alert"></p>
+    </section>
+  </main>
+
+  <script src="popup.js"></script>
+</body>
+</html>
