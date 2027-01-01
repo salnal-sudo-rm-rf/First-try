@@ -1,10 +1,9 @@
-## How to install
+## Nasıl Kurulur?
 
-This is a simple, offline password generator extension for Chromium browsers (Chrome, Edge, Brave, etc.). It doesn't send any data anywhere and uses the built-in Web Crypto API (`crypto.getRandomValues`) to create random passwords.
+Chromium tabanlı tarayıcılar (Chrome, Edge, Brave vb.) için geliştirilmiş basit ve çevrimdışı çalışan bir şifre oluşturucu eklentisidir. Hiçbir veriyi dışarı göndermez ve rastgele şifre üretmek için tarayıcının yerleşik Web Crypto API (`crypto.getRandomValues`) özelliğini kullanır.
 
-1. Download or clone this repo and put all the files (`manifest.json`, `popup.html`, `popup.css`, `popup.js`, and `icon.png` if you have one) into a single folder.
-2. Open your browser's extensions page (`chrome://extensions`, `edge://extensions`, or `brave://extensions`).
-3. Turn on **Developer mode** in the top-right corner.
-4. Click **Load unpacked** and select the folder where you put the files.
-5. Open the Extensions (puzzle) menu in the toolbar and pin **Smart Password Creater** so it's easy to reach.
-
+1. Bu depoyu indirin veya klonlayın ve tüm dosyaları (`manifest.json`, `popup.html`, `popup.css`, `popup.js` ve varsa `icon.png`) tek bir klasörün içine koyun.
+2. Tarayıcınızın uzantılar sayfasını açın (`chrome://extensions`, `edge://extensions` veya `brave://extensions`).
+3. Sağ üst köşeden **Geliştirici modu** (Developer mode) seçeneğini açın.
+4. **Paketlenmemiş öğe yükle** (Load unpacked) butonuna tıklayın ve dosyaların bulunduğu klasörü seçin.
+5. Araç çubuğundaki uzantılar (yapboz) simgesine tıklayıp **Akıllı Şifre Oluşturucu** eklentisini sabitleyerek kolayca kullanmaya başlayın.
